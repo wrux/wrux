@@ -1,8 +1,6 @@
 # 🧞 Callum Bonnyman
 
-* **[blot.tools](https://blot.tools/)** - A privacy focused zero-access encrypted AI agent
-* **[banburyshire.com](https://banburyshire.com/)** - A local digital archive and resource hub
-* **[kacet.com](https://kacet.com/)** - A web3 freelance job marketplace
+* **[sigmx](https://sigmx.dev/)** - a tiny 10kb reactive frontend framework with signals and SSE
 * **[wrux.com](https://wrux.com/)** - Homepage for my development work
 * **[callum.co.uk](https://callum.co.uk/)** - My personal travel blog
 * **[manhole.gallery](https://manhole.gallery/)** - A visual, curated collection of urban utility covers
